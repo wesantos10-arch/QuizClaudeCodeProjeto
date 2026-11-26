@@ -1,10 +1,9 @@
 import { z } from "zod";
 
-export const LEVELS = ["beginner", "intermediate", "advanced"] as const;
-export type Level = (typeof LEVELS)[number];
+import { LEVELS, LOCALES, type Level } from "./levels";
 
-export const LOCALES = ["pt", "en"] as const;
-export type QuizLocale = (typeof LOCALES)[number];
+export { LEVELS, LOCALES };
+export type { Level, PublicQuestion, QuizLocale } from "./levels";
 
 export const CATEGORIES_BY_LEVEL = {
   beginner: ["concepts", "business", "security-privacy", "surfaces"],
@@ -69,9 +68,6 @@ export const questionBankSchema = z.object({
   questions: z.array(questionSchema).min(1),
 });
 export type QuestionBank = z.infer<typeof questionBankSchema>;
-
-/** What the client is allowed to see before answering. */
-export type PublicQuestion = { id: string; level: Level; statement: string };
 
 // ── API payloads ──────────────────────────────────────────────────────────────
 

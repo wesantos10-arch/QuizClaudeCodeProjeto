@@ -20,7 +20,20 @@
     "title": "Quanto você sabe sobre o Claude Code?",
     "subtitle": "15 afirmações de verdadeiro ou falso, do básico ao avançado. Cerca de 5 minutos.",
     "start": "Começar",
-    "leaderboardLink": "Ver ranking"
+    "leaderboardLink": "Ver ranking",
+    "nickname": "Apelido",
+    "nicknameHint": "2 a 20 caracteres. Aparece no ranking.",
+    "team": "Equipe (opcional)",
+    "teamHint": "2 a 30 caracteres.",
+    "starting": "Preparando a partida…",
+    "errors": {
+      "invalid": "Confira o apelido (2–20 caracteres) e a equipe (2–30 caracteres).",
+      "profanity_nickname": "Escolha outro apelido.",
+      "profanity_team": "Escolha outro nome de equipe.",
+      "rate_limited": "Muitas partidas em pouco tempo. Tente de novo mais tarde.",
+      "no_questions": "Não há perguntas disponíveis no momento.",
+      "generic": "Não foi possível iniciar a partida. Tente novamente."
+    }
   },
   "footer": {
     "unofficial": "Projeto independente, não oficial.",
@@ -36,5 +49,63 @@
     "description": "Tivemos um problema ao carregar esta página. Tente novamente.",
     "retry": "Tentar de novo",
     "home": "Voltar ao início"
+  },
+  "play": {
+    "title": "Partida",
+    "loading": "Carregando pergunta…",
+    "progress": "Pergunta {current} de {total}",
+    "score": "Pontuação: {score}",
+    "statementLabel": "Afirmação",
+    "true": "Verdadeiro",
+    "false": "Falso",
+    "shortcuts": "Atalhos: V ou ← para Verdadeiro · F ou → para Falso · Enter para avançar",
+    "timerLabel": "Tempo restante",
+    "seconds": "{seconds} s",
+    "timeWarning": "{seconds} segundos restantes",
+    "correct": "Correto!",
+    "incorrect": "Incorreto",
+    "timeout": "Tempo esgotado",
+    "correctAnswer": "Resposta correta: {answer}",
+    "points": "+{points} pontos",
+    "learnMore": "Saiba mais na documentação",
+    "newTab": "(abre em nova aba)",
+    "next": "Próxima",
+    "seeResult": "Ver resultado",
+    "noSession": {
+      "title": "Nenhuma partida em andamento",
+      "description": "Comece uma nova partida pela página inicial.",
+      "home": "Ir para o início"
+    },
+    "closed": {
+      "title": "Esta partida foi encerrada",
+      "description": "Partidas não concluídas em 30 minutos expiram e não entram no ranking.",
+      "home": "Começar outra partida"
+    },
+    "error": {
+      "description": "Falha de conexão com o servidor.",
+      "retry": "Tentar de novo"
+    }
+  },
+  "result": {
+    "title": "Resultado",
+    "score": "{score} pontos",
+    "correct": "{correct} de {total} acertos",
+    "time": "Tempo total: {seconds} s",
+    "badge": "Selo conquistado",
+    "byLevel": "Desempenho por nível",
+    "levelScore": "{correct}/{total}",
+    "review": "Revise o que você errou",
+    "perfect": "Você acertou todas. Impressionante!",
+    "yourAnswer": "Sua resposta: {answer}",
+    "noAnswer": "Sua resposta: sem resposta (tempo esgotado)",
+    "playAgain": "Jogar novamente",
+    "leaderboard": "Ver ranking"
+  },
+  "badges": {
+    "explorer": "Explorador",
+    "practitioner": "Praticante",
+    "specialist": "Especialista",
+    "expert": "Expert em Claude Code",
+    "master": "Mestre do Claude Code"
   }
 }

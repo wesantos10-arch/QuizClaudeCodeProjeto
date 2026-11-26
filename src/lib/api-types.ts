@@ -1,6 +1,6 @@
 // Response shapes shared by Route Handlers and the client. Types only — no question data.
 import type { Badge } from "./scoring";
-import type { Level, PublicQuestion } from "./schemas";
+import type { Level, PublicQuestion } from "./levels";
 
 export type StartResponse = {
   sessionId: string;

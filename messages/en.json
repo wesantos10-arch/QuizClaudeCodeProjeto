@@ -20,7 +20,20 @@
     "title": "How much do you know about Claude Code?",
     "subtitle": "15 true-or-false statements, from the basics to advanced. About 5 minutes.",
     "start": "Start",
-    "leaderboardLink": "See leaderboard"
+    "leaderboardLink": "See leaderboard",
+    "nickname": "Nickname",
+    "nicknameHint": "2 to 20 characters. Shown on the leaderboard.",
+    "team": "Team (optional)",
+    "teamHint": "2 to 30 characters.",
+    "starting": "Getting your match ready…",
+    "errors": {
+      "invalid": "Check your nickname (2–20 characters) and team (2–30 characters).",
+      "profanity_nickname": "Please choose another nickname.",
+      "profanity_team": "Please choose another team name.",
+      "rate_limited": "Too many matches in a short time. Please try again later.",
+      "no_questions": "No questions are available right now.",
+      "generic": "We could not start the match. Please try again."
+    }
   },
   "footer": {
     "unofficial": "Independent, unofficial project.",
@@ -36,5 +49,63 @@
     "description": "We had a problem loading this page. Please try again.",
     "retry": "Try again",
     "home": "Back to home"
+  },
+  "play": {
+    "title": "Match",
+    "loading": "Loading question…",
+    "progress": "Question {current} of {total}",
+    "score": "Score: {score}",
+    "statementLabel": "Statement",
+    "true": "True",
+    "false": "False",
+    "shortcuts": "Shortcuts: T or ← for True · F or → for False · Enter to continue",
+    "timerLabel": "Time left",
+    "seconds": "{seconds} s",
+    "timeWarning": "{seconds} seconds left",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "timeout": "Time is up",
+    "correctAnswer": "Correct answer: {answer}",
+    "points": "+{points} points",
+    "learnMore": "Learn more in the docs",
+    "newTab": "(opens in a new tab)",
+    "next": "Next",
+    "seeResult": "See result",
+    "noSession": {
+      "title": "No match in progress",
+      "description": "Start a new match from the home page.",
+      "home": "Go to home"
+    },
+    "closed": {
+      "title": "This match has ended",
+      "description": "Matches not finished within 30 minutes expire and do not reach the leaderboard.",
+      "home": "Start another match"
+    },
+    "error": {
+      "description": "Could not reach the server.",
+      "retry": "Try again"
+    }
+  },
+  "result": {
+    "title": "Result",
+    "score": "{score} points",
+    "correct": "{correct} of {total} correct",
+    "time": "Total time: {seconds} s",
+    "badge": "Badge earned",
+    "byLevel": "Performance by level",
+    "levelScore": "{correct}/{total}",
+    "review": "Review what you missed",
+    "perfect": "You got every one right. Impressive!",
+    "yourAnswer": "Your answer: {answer}",
+    "noAnswer": "Your answer: none (time ran out)",
+    "playAgain": "Play again",
+    "leaderboard": "See leaderboard"
+  },
+  "badges": {
+    "explorer": "Explorer",
+    "practitioner": "Practitioner",
+    "specialist": "Specialist",
+    "expert": "Claude Code Expert",
+    "master": "Claude Code Master"
   }
 }
