@@ -29,7 +29,7 @@ npm run test:e2e                 # Playwright; single: npx playwright test tests
 npm run build
 ```
 
-Vitest aliases `server-only` to a stub (`tests/unit/server-only-stub.ts`), so server-only modules can be unit-tested.
+Vitest (`vitest.config.mts`) aliases `server-only` to a stub (`tests/unit/server-only-stub.ts`), so server-only modules can be unit-tested.
 
 ## i18n layout
 

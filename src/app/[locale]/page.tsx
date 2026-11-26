@@ -16,11 +16,14 @@ export default function HomePage({ params }: PageProps<"/[locale]">) {
       <div className="flex flex-wrap gap-3">
         <Link
           href="/play"
-          className="rounded-lg bg-accent px-5 py-3 font-semibold text-accent-foreground"
+          className="rounded-lg bg-accent px-5 py-3 font-semibold text-accent-foreground hover:opacity-90"
         >
           {t("start")}
         </Link>
-        <Link href="/leaderboard" className="rounded-lg border border-border px-5 py-3">
+        <Link
+          href="/leaderboard"
+          className="rounded-lg border border-border px-5 py-3 hover:bg-surface"
+        >
           {t("leaderboardLink")}
         </Link>
       </div>

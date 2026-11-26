@@ -10,6 +10,10 @@
       "beginner": "Iniciante",
       "intermediate": "Intermediário",
       "advanced": "Avançado"
+    },
+    "languageNames": {
+      "pt": "Português",
+      "en": "English"
     }
   },
   "home": {
@@ -21,5 +25,16 @@
   "footer": {
     "unofficial": "Projeto independente, não oficial.",
     "privacy": "Não coletamos e-mail, nome real nem IP. Seu apelido e equipe aparecem publicamente no ranking."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço que você acessou não existe.",
+    "home": "Voltar ao início"
+  },
+  "error": {
+    "title": "Algo deu errado",
+    "description": "Tivemos um problema ao carregar esta página. Tente novamente.",
+    "retry": "Tentar de novo",
+    "home": "Voltar ao início"
   }
 }

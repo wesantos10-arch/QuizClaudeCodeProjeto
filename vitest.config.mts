@@ -12,5 +12,7 @@ export default defineConfig({
   test: {
     include: ["tests/unit/**/*.test.ts"],
     environment: "node",
+    // Until phase 2 adds the first unit tests, an empty suite must not fail CI.
+    passWithNoTests: true,
   },
 });
