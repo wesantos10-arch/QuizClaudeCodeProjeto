@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f8f7;
+  --surface: #ffffff;
+  --foreground: #1c1c1a;
+  --muted: #5c5c57;
+  --border: #e2e2de;
+  --accent: #1c1c1a;
+  --accent-foreground: #ffffff;
+
+  /* Level colors (always paired with a text label) */
+  --level-beginner: #15803d;
+  --level-intermediate: #b45309;
+  --level-advanced: #7e22ce;
+
+  --success: #15803d;
+  --danger: #b91c1c;
+  --warning: #b45309;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121211;
+    --surface: #1c1c1a;
+    --foreground: #ededea;
+    --muted: #a3a39d;
+    --border: #33332f;
+    --accent: #ededea;
+    --accent-foreground: #121211;
+
+    --level-beginner: #4ade80;
+    --level-intermediate: #fbbf24;
+    --level-advanced: #c084fc;
+
+    --success: #4ade80;
+    --danger: #f87171;
+    --warning: #fbbf24;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-level-beginner: var(--level-beginner);
+  --color-level-intermediate: var(--level-intermediate);
+  --color-level-advanced: var(--level-advanced);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

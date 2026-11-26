@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Quiz Claude Code — Verdadeiro ou Falso",
+    "description": "15 afirmações sobre o Claude Code, do básico ao avançado. Descubra o que você já sabe e aprenda com a documentação oficial."
+  },
+  "common": {
+    "appName": "Quiz Claude Code",
+    "languageSwitcher": "Idioma",
+    "levels": {
+      "beginner": "Iniciante",
+      "intermediate": "Intermediário",
+      "advanced": "Avançado"
+    }
+  },
+  "home": {
+    "title": "Quanto você sabe sobre o Claude Code?",
+    "subtitle": "15 afirmações de verdadeiro ou falso, do básico ao avançado. Cerca de 5 minutos.",
+    "start": "Começar",
+    "leaderboardLink": "Ver ranking"
+  },
+  "footer": {
+    "unofficial": "Projeto independente, não oficial.",
+    "privacy": "Não coletamos e-mail, nome real nem IP. Seu apelido e equipe aparecem publicamente no ranking."
+  }
+}

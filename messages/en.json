@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Claude Code Quiz — True or False",
+    "description": "15 statements about Claude Code, from the basics to advanced. Find out what you already know and learn from the official docs."
+  },
+  "common": {
+    "appName": "Claude Code Quiz",
+    "languageSwitcher": "Language",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
+  },
+  "home": {
+    "title": "How much do you know about Claude Code?",
+    "subtitle": "15 true-or-false statements, from the basics to advanced. About 5 minutes.",
+    "start": "Start",
+    "leaderboardLink": "See leaderboard"
+  },
+  "footer": {
+    "unofficial": "Independent, unofficial project.",
+    "privacy": "We don't collect email, real names or IP addresses. Your nickname and team are shown publicly on the leaderboard."
+  }
+}
