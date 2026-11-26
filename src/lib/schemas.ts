@@ -93,6 +93,7 @@ export const answerRequestSchema = z.object({
   sessionId: z.uuid(),
   index: z.number().int().min(0).max(14),
   answer: z.boolean().nullable(),
+  locale: z.enum(LOCALES).optional(),
 });
 export type AnswerRequest = z.infer<typeof answerRequestSchema>;
 
