@@ -1,0 +1,1026 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-26",
+  "questions": [
+    {
+      "id": "beg-001",
+      "level": "beginner",
+      "category": "concepts",
+      "answer": true,
+      "statement": {
+        "pt": "O Claude Code é uma ferramenta agêntica: ele lê o código do projeto, edita arquivos e executa comandos.",
+        "en": "Claude Code is an agentic tool: it reads the project's code, edits files and runs commands."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. A documentação define o Claude Code como uma ferramenta de programação agêntica que lê a base de código, edita arquivos, executa comandos e se integra às suas ferramentas.",
+        "en": "True. The docs define Claude Code as an agentic coding tool that reads your codebase, edits files, runs commands and integrates with your development tools."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-002",
+      "level": "beginner",
+      "category": "concepts",
+      "answer": false,
+      "statement": {
+        "pt": "O Claude Code apenas sugere trechos de código; ele não consegue editar arquivos nem executar comandos.",
+        "en": "Claude Code only suggests code snippets; it cannot edit files or run commands."
+      },
+      "explanation": {
+        "pt": "Falso. Diferente de um chat que só sugere código, o Claude Code age no projeto: edita arquivos e executa comandos, pedindo permissão conforme o modo configurado.",
+        "en": "False. Unlike a chat that only suggests code, Claude Code acts on the project: it edits files and runs commands, asking for permission according to the configured mode."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-003",
+      "level": "beginner",
+      "category": "concepts",
+      "answer": true,
+      "statement": {
+        "pt": "O Claude Code usa o mesmo motor em todas as superfícies (terminal, IDE, desktop e web), cada uma adaptada a um jeito de trabalhar.",
+        "en": "Claude Code runs the same engine on every surface (terminal, IDE, desktop and web), each tuned for a different way of working."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Segundo a documentação, o motor é o mesmo em todo lugar; o que muda é a interface, pensada para cada forma de trabalho.",
+        "en": "True. According to the docs, the underlying engine is the same everywhere; what changes is the interface, tuned for each way of working."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/platforms",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-004",
+      "level": "beginner",
+      "category": "concepts",
+      "answer": false,
+      "statement": {
+        "pt": "Como o Claude Code permite desfazer as próprias alterações, a equipe não precisa mais de controle de versão como o Git.",
+        "en": "Since Claude Code can undo its own changes, the team no longer needs version control such as Git."
+      },
+      "explanation": {
+        "pt": "Falso. Os checkpoints servem para recuperação rápida dentro da sessão. Para histórico permanente e colaboração, a documentação recomenda continuar usando Git.",
+        "en": "False. Checkpoints are meant for quick, session-level recovery. For permanent history and collaboration, the docs recommend you keep using Git."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/checkpointing",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-005",
+      "level": "beginner",
+      "category": "concepts",
+      "answer": true,
+      "statement": {
+        "pt": "É possível voltar atrás e desfazer as edições de arquivos que o Claude Code fez durante uma sessão.",
+        "en": "You can go back and undo the file edits Claude Code made during a session."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O Claude Code registra automaticamente as edições que faz; o comando /rewind (ou /undo) permite restaurar o código e/ou a conversa a um ponto anterior.",
+        "en": "True. Claude Code automatically tracks the edits it makes; the /rewind command (or /undo) restores code and/or the conversation to an earlier point."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/checkpointing",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-006",
+      "level": "beginner",
+      "category": "business",
+      "answer": false,
+      "statement": {
+        "pt": "O plano gratuito do claude.ai inclui acesso ao Claude Code.",
+        "en": "The free claude.ai plan includes access to Claude Code."
+      },
+      "explanation": {
+        "pt": "Falso. O Claude Code exige uma conta Pro, Max, Ultra, Team, Enterprise ou Console; o plano gratuito do claude.ai não inclui o Claude Code.",
+        "en": "False. Claude Code requires a Pro, Max, Ultra, Team, Enterprise or Console account; the free claude.ai plan does not include Claude Code."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/setup",
+      "volatile": true,
+      "reviewed": false
+    },
+    {
+      "id": "beg-007",
+      "level": "beginner",
+      "category": "business",
+      "answer": true,
+      "statement": {
+        "pt": "Empresas podem usar o Claude Code por meio de provedores de nuvem, como o Amazon Bedrock, além das contas diretas da Anthropic.",
+        "en": "Companies can use Claude Code through cloud providers such as Amazon Bedrock, in addition to direct Anthropic accounts."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Além de assinaturas e do Claude Console, equipes podem usar provedores de nuvem como Amazon Bedrock, Google Cloud e Microsoft Foundry, com cobrança pelo próprio provedor.",
+        "en": "True. Besides subscriptions and the Claude Console, teams can use cloud providers such as Amazon Bedrock, Google Cloud and Microsoft Foundry, billed through that provider."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/authentication",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-008",
+      "level": "beginner",
+      "category": "business",
+      "answer": false,
+      "statement": {
+        "pt": "Quem assina os planos Pro ou Max paga o Claude Code à parte, por token consumido, além da assinatura.",
+        "en": "Pro or Max subscribers pay for Claude Code separately, per token used, on top of their subscription."
+      },
+      "explanation": {
+        "pt": "Falso. Nos planos Pro, Max e Ultra o uso do Claude Code está incluído na assinatura, dentro dos limites do plano. A cobrança por token vale para o Console e provedores de nuvem.",
+        "en": "False. On Pro, Max and Ultra, Claude Code usage is included in the subscription, within the plan's limits. Per-token billing applies to the Console and cloud providers."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/costs",
+      "volatile": true,
+      "reviewed": false
+    },
+    {
+      "id": "beg-009",
+      "level": "beginner",
+      "category": "business",
+      "answer": true,
+      "statement": {
+        "pt": "Com o Claude for Teams ou Enterprise, os membros acessam o Claude Code e o Claude na web com uma única assinatura.",
+        "en": "With Claude for Teams or Enterprise, members get both Claude Code and Claude on the web with a single subscription."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. A documentação recomenda Teams/Enterprise para a maioria das organizações: uma assinatura, cobrança centralizada e nenhuma infraestrutura para configurar.",
+        "en": "True. The docs recommend Teams/Enterprise for most organizations: one subscription, centralized billing and no infrastructure to set up."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/third-party-integrations",
+      "volatile": true,
+      "reviewed": false
+    },
+    {
+      "id": "beg-010",
+      "level": "beginner",
+      "category": "business",
+      "answer": false,
+      "statement": {
+        "pt": "O app desktop do Claude Code pode ser usado gratuitamente, sem assinatura paga.",
+        "en": "The Claude Code desktop app can be used for free, without a paid subscription."
+      },
+      "explanation": {
+        "pt": "Falso. A documentação informa que o app desktop exige uma assinatura paga do Claude.",
+        "en": "False. The docs state that the desktop app requires a paid Claude subscription."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/overview",
+      "volatile": true,
+      "reviewed": false
+    },
+    {
+      "id": "beg-011",
+      "level": "beginner",
+      "category": "security-privacy",
+      "answer": true,
+      "statement": {
+        "pt": "Mesmo usando o Claude Code, você continua responsável por revisar o código e os comandos propostos antes de aprová-los.",
+        "en": "Even when using Claude Code, you remain responsible for reviewing proposed code and commands before approving them."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. A página de segurança diz que a revisão do que é proposto, antes da aprovação, é responsabilidade do usuário.",
+        "en": "True. The security page says reviewing what is proposed, before approval, is the user's responsibility."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/security",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-012",
+      "level": "beginner",
+      "category": "security-privacy",
+      "answer": false,
+      "statement": {
+        "pt": "As proteções de segurança do Claude Code tornam o sistema totalmente imune a ataques.",
+        "en": "Claude Code's security protections make the system completely immune to attacks."
+      },
+      "explanation": {
+        "pt": "Falso. As proteções reduzem bastante o risco, mas a própria documentação afirma que nenhum sistema é totalmente imune; por isso a revisão humana continua importante.",
+        "en": "False. The protections significantly reduce risk, but the docs themselves say no system is completely immune, which is why human review still matters."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/security",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-013",
+      "level": "beginner",
+      "category": "security-privacy",
+      "answer": false,
+      "statement": {
+        "pt": "Em contratos comerciais (Team, Enterprise ou API), a Anthropic treina seus modelos com o código enviado ao Claude Code por padrão.",
+        "en": "Under commercial terms (Team, Enterprise or API), Anthropic trains its models on code sent to Claude Code by default."
+      },
+      "explanation": {
+        "pt": "Falso. Sob termos comerciais, a Anthropic não treina modelos com o código ou os prompts enviados ao Claude Code, a menos que o cliente opte por compartilhar esses dados.",
+        "en": "False. Under commercial terms, Anthropic does not train models on code or prompts sent to Claude Code unless the customer chooses to provide that data."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/data-usage",
+      "volatile": true,
+      "reviewed": false
+    },
+    {
+      "id": "beg-014",
+      "level": "beginner",
+      "category": "security-privacy",
+      "answer": true,
+      "statement": {
+        "pt": "No modo Manual, o Claude Code pede sua aprovação antes da maioria das ações que editam arquivos ou executam comandos.",
+        "en": "In Manual mode, Claude Code asks for your approval before most actions that edit files or run commands."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. No modo Manual, o Claude Code para e pergunta antes de editar arquivos, executar comandos no terminal ou acessar a rede.",
+        "en": "True. In Manual mode, Claude Code stops and asks before editing files, running shell commands or reaching the network."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-015",
+      "level": "beginner",
+      "category": "security-privacy",
+      "answer": true,
+      "statement": {
+        "pt": "Em planos individuais como Pro e Max, o próprio usuário escolhe se seus dados podem ser usados para melhorar os modelos.",
+        "en": "On individual plans such as Pro and Max, users choose whether their data may be used to improve the models."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Para contas de consumidor, a Anthropic dá ao usuário a escolha de permitir ou não o uso dos dados para melhorar modelos futuros, e isso muda o tempo de retenção.",
+        "en": "True. For consumer accounts, Anthropic lets users choose whether to allow their data to be used to improve future models, which also changes how long it is retained."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/data-usage",
+      "volatile": true,
+      "reviewed": false
+    },
+    {
+      "id": "beg-016",
+      "level": "beginner",
+      "category": "surfaces",
+      "answer": false,
+      "statement": {
+        "pt": "O Claude Code só pode ser usado pelo terminal.",
+        "en": "Claude Code can only be used from the terminal."
+      },
+      "explanation": {
+        "pt": "Falso. Além do terminal, o Claude Code está disponível em IDEs (VS Code e JetBrains), no app desktop e no navegador.",
+        "en": "False. Besides the terminal, Claude Code is available in IDEs (VS Code and JetBrains), the desktop app and the browser."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-017",
+      "level": "beginner",
+      "category": "surfaces",
+      "answer": true,
+      "statement": {
+        "pt": "O Claude Code pode ser usado dentro do VS Code e de IDEs JetBrains, como IntelliJ e PyCharm.",
+        "en": "Claude Code can be used inside VS Code and JetBrains IDEs such as IntelliJ and PyCharm."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Há uma extensão para VS Code e um plugin para IDEs JetBrains, que mostram as alterações no visualizador de diffs da própria IDE.",
+        "en": "True. There is a VS Code extension and a plugin for JetBrains IDEs, which show changes in the IDE's own diff viewer."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/platforms",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-018",
+      "level": "beginner",
+      "category": "surfaces",
+      "answer": false,
+      "statement": {
+        "pt": "Uma sessão do Claude Code na web para de rodar assim que você fecha o laptop.",
+        "en": "A Claude Code session on the web stops running as soon as you close your laptop."
+      },
+      "explanation": {
+        "pt": "Falso. Sessões na nuvem rodam em infraestrutura gerenciada pela Anthropic e continuam depois que você fecha o laptop; dá para acompanhá-las de qualquer dispositivo.",
+        "en": "False. Cloud sessions run on Anthropic-managed infrastructure and keep going after you close your laptop; you can check on them from any device."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/claude-code-on-the-web",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-019",
+      "level": "beginner",
+      "category": "surfaces",
+      "answer": true,
+      "statement": {
+        "pt": "O app desktop do Claude já inclui o Claude Code, sem precisar instalar a versão de terminal separadamente.",
+        "en": "The Claude desktop app already includes Claude Code, with no need to install the terminal version separately."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. No app desktop, o Claude Code é a aba Code, e a documentação diz que não é necessário instalar a CLI à parte.",
+        "en": "True. In the desktop app, Claude Code is the Code tab, and the docs say you don't need to install the CLI separately."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "beg-020",
+      "level": "beginner",
+      "category": "surfaces",
+      "answer": false,
+      "statement": {
+        "pt": "Usar o Claude Code no terminal e no VS Code no mesmo projeto exige configurar tudo duas vezes, pois eles não compartilham configuração.",
+        "en": "Using Claude Code in the terminal and in VS Code on the same project means setting everything up twice, since they share no configuration."
+      },
+      "explanation": {
+        "pt": "Falso. Dá para misturar superfícies no mesmo projeto: configuração, memória do projeto e servidores MCP são compartilhados entre as superfícies locais.",
+        "en": "False. You can mix surfaces on the same project: configuration, project memory and MCP servers are shared across the local surfaces."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/platforms",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-001",
+      "level": "intermediate",
+      "category": "getting-started",
+      "answer": true,
+      "statement": {
+        "pt": "Uma instalação nativa do Claude Code se atualiza automaticamente em segundo plano.",
+        "en": "A native Claude Code installation updates itself automatically in the background."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Instalações nativas se atualizam sozinhas. Já instalações via Homebrew, WinGet, apt, dnf ou apk não se atualizam automaticamente por padrão.",
+        "en": "True. Native installations update themselves. Installs via Homebrew, WinGet, apt, dnf or apk do not auto-update by default."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/setup",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-002",
+      "level": "intermediate",
+      "category": "getting-started",
+      "answer": false,
+      "statement": {
+        "pt": "No Windows nativo, o Claude Code só funciona se o Git for Windows estiver instalado.",
+        "en": "On native Windows, Claude Code only works if Git for Windows is installed."
+      },
+      "explanation": {
+        "pt": "Falso. O Git for Windows é opcional: sem ele, o Claude Code usa o PowerShell como ferramenta de shell. Também não é preciso rodar como Administrador.",
+        "en": "False. Git for Windows is optional: without it, Claude Code uses PowerShell as its shell tool. You also don't need to run as Administrator."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/setup",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-003",
+      "level": "intermediate",
+      "category": "claude-md",
+      "answer": true,
+      "statement": {
+        "pt": "O comando `/init` gera um `CLAUDE.md` inicial; se já existir um, ele sugere melhorias em vez de sobrescrever o arquivo.",
+        "en": "The `/init` command generates a starter `CLAUDE.md`; if one already exists, it suggests improvements instead of overwriting it."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O /init analisa o projeto e cria um CLAUDE.md inicial; quando o arquivo já existe, ele propõe melhorias em vez de substituí-lo.",
+        "en": "True. /init analyzes the project and creates a starter CLAUDE.md; when the file already exists, it proposes improvements rather than replacing it."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/memory",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-004",
+      "level": "intermediate",
+      "category": "claude-md",
+      "answer": false,
+      "statement": {
+        "pt": "Escrever uma proibição no `CLAUDE.md` garante tecnicamente que o Claude Code nunca vai executar aquela ação.",
+        "en": "Writing a prohibition in `CLAUDE.md` technically guarantees that Claude Code will never perform that action."
+      },
+      "explanation": {
+        "pt": "Falso. O CLAUDE.md é contexto, não configuração imposta. Para bloquear uma ação de fato, use regras de permissão (deny) ou um hook PreToolUse.",
+        "en": "False. CLAUDE.md is context, not enforced configuration. To actually block an action, use permission rules (deny) or a PreToolUse hook."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/memory",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-005",
+      "level": "intermediate",
+      "category": "slash-commands",
+      "answer": false,
+      "statement": {
+        "pt": "O comando `/clear` resume a conversa atual para liberar contexto, mantendo a continuidade do trabalho.",
+        "en": "The `/clear` command summarizes the current conversation to free up context while keeping continuity."
+      },
+      "explanation": {
+        "pt": "Falso. O /clear inicia uma conversa nova, com contexto vazio. Quem resume a conversa para liberar contexto, mantendo a continuidade, é o /compact.",
+        "en": "False. /clear starts a new conversation with empty context. The command that summarizes the conversation to free context while keeping continuity is /compact."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/commands",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-006",
+      "level": "intermediate",
+      "category": "slash-commands",
+      "answer": true,
+      "statement": {
+        "pt": "O `/compact` aceita instruções opcionais para orientar o foco do resumo da conversa.",
+        "en": "`/compact` accepts optional instructions to steer the focus of the conversation summary."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O formato é /compact [instruções]: ele libera contexto resumindo a conversa, e você pode dizer no que o resumo deve focar.",
+        "en": "True. The form is /compact [instructions]: it frees context by summarizing the conversation, and you can say what the summary should focus on."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/commands",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-007",
+      "level": "intermediate",
+      "category": "permissions",
+      "answer": true,
+      "statement": {
+        "pt": "As regras de permissão são avaliadas na ordem deny, ask e allow; uma regra allow não abre exceção em uma regra deny.",
+        "en": "Permission rules are evaluated in the order deny, ask, allow; an allow rule cannot carve an exception out of a deny rule."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. A primeira correspondência nessa ordem decide o resultado, e a especificidade da regra não muda a ordem. Por isso um deny sempre vence um allow.",
+        "en": "True. The first match in that order decides the outcome, and rule specificity doesn't change the order. That is why a deny always beats an allow."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/permissions",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-008",
+      "level": "intermediate",
+      "category": "permissions",
+      "answer": false,
+      "statement": {
+        "pt": "No modo `acceptEdits`, o Claude Code continua pedindo aprovação antes de cada edição de arquivo.",
+        "en": "In `acceptEdits` mode, Claude Code still asks for approval before every file edit."
+      },
+      "explanation": {
+        "pt": "Falso. No acceptEdits, leituras, edições de arquivos e comandos comuns de sistema de arquivos (mkdir, mv, cp…) rodam sem perguntar. Remoções em caminhos críticos ainda pedem confirmação.",
+        "en": "False. In acceptEdits, reads, file edits and common filesystem commands (mkdir, mv, cp…) run without asking. Removals on critical paths still prompt."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-009",
+      "level": "intermediate",
+      "category": "mcp",
+      "answer": true,
+      "statement": {
+        "pt": "O MCP (Model Context Protocol) permite conectar o Claude Code a ferramentas e fontes de dados externas.",
+        "en": "MCP (Model Context Protocol) lets you connect Claude Code to external tools and data sources."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Servidores MCP dão ao Claude Code acesso a ferramentas e dados externos; eles são adicionados com claude mcp add e gerenciados com /mcp.",
+        "en": "True. MCP servers give Claude Code access to external tools and data; you add them with claude mcp add and manage them with /mcp."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/mcp",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-010",
+      "level": "intermediate",
+      "category": "mcp",
+      "answer": false,
+      "statement": {
+        "pt": "Para conectar servidores MCP remotos, o transporte recomendado pela documentação é o SSE.",
+        "en": "To connect remote MCP servers, the transport recommended by the docs is SSE."
+      },
+      "explanation": {
+        "pt": "Falso. A recomendação para servidores remotos é o transporte HTTP; o SSE está obsoleto (deprecated) e deve ser evitado quando houver HTTP.",
+        "en": "False. HTTP is the recommended transport for remote servers; SSE is deprecated and should be avoided where HTTP is available."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/mcp",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-011",
+      "level": "intermediate",
+      "category": "skills",
+      "answer": true,
+      "statement": {
+        "pt": "Uma skill é uma pasta com um arquivo `SKILL.md`, e você pode chamá-la diretamente digitando `/nome-da-skill`.",
+        "en": "A skill is a folder with a `SKILL.md` file, and you can invoke it directly by typing `/skill-name`."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O SKILL.md traz as instruções da skill. O Claude a usa quando é relevante, e você também pode invocá-la manualmente com /nome-da-skill.",
+        "en": "True. SKILL.md holds the skill's instructions. Claude uses it when relevant, and you can also invoke it manually with /skill-name."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/skills",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-012",
+      "level": "intermediate",
+      "category": "skills",
+      "answer": false,
+      "statement": {
+        "pt": "O conteúdo completo de todas as skills instaladas é carregado no contexto assim que a sessão começa.",
+        "en": "The full content of every installed skill is loaded into context as soon as the session starts."
+      },
+      "explanation": {
+        "pt": "Falso. Só a descrição de cada skill fica no contexto; o conteúdo completo é carregado quando a skill é invocada. Isso economiza contexto.",
+        "en": "False. Only each skill's description stays in context; the full content loads when the skill is invoked. This saves context."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/skills",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-013",
+      "level": "intermediate",
+      "category": "subagents",
+      "answer": true,
+      "statement": {
+        "pt": "Cada subagent roda em sua própria janela de contexto, com prompt de sistema, ferramentas e permissões próprios.",
+        "en": "Each subagent runs in its own context window, with its own system prompt, tool access and permissions."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Por ter contexto separado, um subagent pode fazer buscas extensas sem encher o contexto da conversa principal.",
+        "en": "True. Because it has a separate context, a subagent can do extensive searching without filling up the main conversation's context."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-014",
+      "level": "intermediate",
+      "category": "subagents",
+      "answer": false,
+      "statement": {
+        "pt": "O subagent embutido Explore pode criar e editar arquivos no projeto.",
+        "en": "The built-in Explore subagent can create and edit files in the project."
+      },
+      "explanation": {
+        "pt": "Falso. O Explore é um agente rápido e somente leitura: as ferramentas Write e Edit são negadas a ele.",
+        "en": "False. Explore is a fast, read-only agent: the Write and Edit tools are denied to it."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-015",
+      "level": "intermediate",
+      "category": "plan-mode",
+      "answer": false,
+      "statement": {
+        "pt": "No plan mode, o Claude Code edita os arquivos do projeto livremente enquanto elabora o plano.",
+        "en": "In plan mode, Claude Code freely edits project files while it works out the plan."
+      },
+      "explanation": {
+        "pt": "Falso. No plan mode o Claude pesquisa, lê arquivos e escreve um plano, mas não edita o código-fonte até você aprovar o plano.",
+        "en": "False. In plan mode Claude researches, reads files and writes a plan, but does not edit your source until you approve the plan."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-016",
+      "level": "intermediate",
+      "category": "plan-mode",
+      "answer": true,
+      "statement": {
+        "pt": "Dá para entrar no plan mode com o comando `/plan` ou iniciando com `claude --permission-mode plan`.",
+        "en": "You can enter plan mode with the `/plan` command or by starting with `claude --permission-mode plan`."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Além dessas duas formas, também é possível alternar para o plan mode com Shift+Tab durante a sessão.",
+        "en": "True. Besides those two ways, you can also switch into plan mode with Shift+Tab during a session."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-017",
+      "level": "intermediate",
+      "category": "memory",
+      "answer": true,
+      "statement": {
+        "pt": "Arquivos `CLAUDE.md` em subpastas do projeto são carregados sob demanda, quando o Claude trabalha com arquivos daquela pasta.",
+        "en": "`CLAUDE.md` files in project subfolders are loaded on demand, when Claude works with files in that folder."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Os CLAUDE.md do diretório atual e dos diretórios acima são carregados na inicialização; os de subpastas só quando o Claude lê ou edita arquivos nelas.",
+        "en": "True. CLAUDE.md files in the working directory and above load at launch; those in subfolders load only when Claude reads or edits files there."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/memory",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-018",
+      "level": "intermediate",
+      "category": "memory",
+      "answer": false,
+      "statement": {
+        "pt": "O arquivo `CLAUDE.local.md` deve ser commitado no repositório para que toda a equipe compartilhe essas preferências.",
+        "en": "The `CLAUDE.local.md` file should be committed to the repository so the whole team shares those preferences."
+      },
+      "explanation": {
+        "pt": "Falso. O CLAUDE.local.md guarda preferências pessoais do projeto e deve ir para o .gitignore. O que a equipe compartilha fica no CLAUDE.md.",
+        "en": "False. CLAUDE.local.md holds personal, project-specific preferences and should be in .gitignore. What the team shares goes in CLAUDE.md."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/memory",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-019",
+      "level": "intermediate",
+      "category": "worktrees",
+      "answer": false,
+      "statement": {
+        "pt": "Com `claude --worktree`, todos os arquivos ignorados pelo git, como o `.env`, são copiados automaticamente para o novo worktree.",
+        "en": "With `claude --worktree`, every git-ignored file, such as `.env`, is copied into the new worktree automatically."
+      },
+      "explanation": {
+        "pt": "Falso. Só são copiados os arquivos ignorados que casam com um padrão no arquivo .worktreeinclude, que usa a sintaxe do .gitignore.",
+        "en": "False. Only ignored files that match a pattern in the .worktreeinclude file, which uses .gitignore syntax, are copied."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/worktrees",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "int-020",
+      "level": "intermediate",
+      "category": "worktrees",
+      "answer": true,
+      "statement": {
+        "pt": "A flag `--worktree` (ou `-w`) inicia o Claude Code em um git worktree isolado, para trabalhar em paralelo sem mexer no seu diretório atual.",
+        "en": "The `--worktree` (or `-w`) flag starts Claude Code in an isolated git worktree, so you can work in parallel without touching your current checkout."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Por padrão o worktree é criado em .claude/worktrees/<nome>/, em uma branch chamada worktree-<nome>.",
+        "en": "True. By default the worktree is created in .claude/worktrees/<name>/, on a branch named worktree-<name>."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/worktrees",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-001",
+      "level": "advanced",
+      "category": "hooks",
+      "answer": true,
+      "statement": {
+        "pt": "Hooks são executados pelo próprio harness do Claude Code a partir da configuração em `settings.json`, e não decididos pelo modelo.",
+        "en": "Hooks are run by the Claude Code harness itself from the configuration in `settings.json`, not decided by the model."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Hooks são comandos (ou chamadas HTTP, prompts etc.) configurados em settings e disparados automaticamente em eventos do ciclo de vida, como PreToolUse.",
+        "en": "True. Hooks are commands (or HTTP calls, prompts, etc.) configured in settings and fired automatically on lifecycle events such as PreToolUse."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/hooks",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-002",
+      "level": "advanced",
+      "category": "hooks",
+      "answer": false,
+      "statement": {
+        "pt": "O evento de hook `Stop` dispara depois de cada chamada de ferramenta.",
+        "en": "The `Stop` hook event fires after every tool call."
+      },
+      "explanation": {
+        "pt": "Falso. O Stop dispara quando o Claude termina de responder (uma vez por turno). Os eventos por chamada de ferramenta são PreToolUse e PostToolUse.",
+        "en": "False. Stop fires when Claude finishes responding (once per turn). The per-tool-call events are PreToolUse and PostToolUse."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/hooks",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-003",
+      "level": "advanced",
+      "category": "hooks",
+      "answer": false,
+      "statement": {
+        "pt": "O evento `UserPromptSubmit` aceita um `matcher` para filtrar quais prompts disparam o hook.",
+        "en": "The `UserPromptSubmit` event accepts a `matcher` to filter which prompts trigger the hook."
+      },
+      "explanation": {
+        "pt": "Falso. UserPromptSubmit não tem suporte a matcher: o hook dispara em todo prompt enviado. Matchers por nome de ferramenta valem para eventos como PreToolUse.",
+        "en": "False. UserPromptSubmit has no matcher support: the hook fires on every submitted prompt. Tool-name matchers apply to events such as PreToolUse."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/hooks",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-004",
+      "level": "advanced",
+      "category": "settings",
+      "answer": true,
+      "statement": {
+        "pt": "Na precedência de settings, as configurações gerenciadas ficam acima da linha de comando, que fica acima dos arquivos do projeto e do usuário.",
+        "en": "In settings precedence, managed settings sit above the command line, which sits above project and user files."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. A ordem, da maior para a menor, é: managed, linha de comando, projeto local, projeto compartilhado e usuário.",
+        "en": "True. From highest to lowest the order is: managed, command line, local project, shared project and user."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/settings",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-005",
+      "level": "advanced",
+      "category": "settings",
+      "answer": false,
+      "statement": {
+        "pt": "Se `permissions.allow` estiver definido no settings do usuário e no do projeto, a lista do projeto substitui a do usuário.",
+        "en": "If `permissions.allow` is set in both user and project settings, the project list replaces the user list."
+      },
+      "explanation": {
+        "pt": "Falso. Listas como permissions.allow são combinadas entre os arquivos em vez de uma sobrescrever a outra (com poucas exceções, como availableModels).",
+        "en": "False. Lists such as permissions.allow are merged across files rather than one overriding the other (with a few exceptions, such as availableModels)."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/settings",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-006",
+      "level": "advanced",
+      "category": "settings",
+      "answer": false,
+      "statement": {
+        "pt": "Os arquivos `settings.json` do Claude Code aceitam comentários com `//` e vírgulas no final de listas.",
+        "en": "Claude Code `settings.json` files accept `//` comments and trailing commas."
+      },
+      "explanation": {
+        "pt": "Falso. Os arquivos de settings são JSON estrito: um comentário // ou uma vírgula sobrando é erro de sintaxe.",
+        "en": "False. Settings files are strict JSON: a // comment or a trailing comma is a syntax error."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/settings",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-007",
+      "level": "advanced",
+      "category": "headless-ci",
+      "answer": true,
+      "statement": {
+        "pt": "A flag `-p` executa o Claude Code em modo não interativo (headless), útil para scripts e CI.",
+        "en": "The `-p` flag runs Claude Code in non-interactive (headless) mode, useful for scripts and CI."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Com claude -p “prompt”, o Claude Code executa a tarefa, imprime o resultado e sai, sem sessão interativa.",
+        "en": "True. With claude -p “prompt”, Claude Code runs the task, prints the result and exits, with no interactive session."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/headless",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-008",
+      "level": "advanced",
+      "category": "headless-ci",
+      "answer": true,
+      "statement": {
+        "pt": "Com `--output-format json`, o modo `-p` retorna um JSON com o resultado, o ID da sessão e metadados.",
+        "en": "With `--output-format json`, `-p` mode returns JSON with the result, the session ID and metadata."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Os formatos são text (padrão), json e stream-json (JSON por linha, em tempo real). O session_id do JSON permite retomar a conversa com --resume.",
+        "en": "True. The formats are text (default), json and stream-json (newline-delimited, real time). The JSON's session_id lets you continue with --resume."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/headless",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-009",
+      "level": "advanced",
+      "category": "headless-ci",
+      "answer": false,
+      "statement": {
+        "pt": "Uma execução com `claude -p` exibe o diálogo de confiança do workspace antes de começar.",
+        "en": "A `claude -p` run shows the workspace trust dialog before it starts."
+      },
+      "explanation": {
+        "pt": "Falso. Uma sessão -p não mostra o diálogo de confiança. Por isso ela pode rodar hooks do .claude/settings.json do projeto mesmo em pastas nunca confiadas, a menos que use --bare.",
+        "en": "False. A -p session shows no workspace trust dialog. That is why it can run hooks from the project's .claude/settings.json even in untrusted folders, unless you use --bare."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/headless",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-010",
+      "level": "advanced",
+      "category": "agent-sdk",
+      "answer": true,
+      "statement": {
+        "pt": "O Agent SDK oferece as mesmas ferramentas, loop de agente e gestão de contexto do Claude Code, programáveis em Python e TypeScript.",
+        "en": "The Agent SDK provides the same tools, agent loop and context management that power Claude Code, programmable in Python and TypeScript."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O Agent SDK é uma biblioteca que roda o próprio binário do Claude Code e expõe ferramentas, hooks, subagents, MCP e permissões para o seu código.",
+        "en": "True. The Agent SDK is a library that runs the Claude Code binary and exposes tools, hooks, subagents, MCP and permissions to your code."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-011",
+      "level": "advanced",
+      "category": "agent-sdk",
+      "answer": false,
+      "statement": {
+        "pt": "Um produto de terceiros construído com o Agent SDK pode ser lançado com o nome “Claude Code”.",
+        "en": "A third-party product built with the Agent SDK may be launched under the name “Claude Code”."
+      },
+      "explanation": {
+        "pt": "Falso. As regras de marca não permitem usar “Claude Code” nem “Claude Code Agent” em produtos de terceiros; um nome como “Claude Agent” é permitido.",
+        "en": "False. The branding rules don't allow “Claude Code” or “Claude Code Agent” in third-party products; a name like “Claude Agent” is allowed."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-012",
+      "level": "advanced",
+      "category": "agent-sdk",
+      "answer": true,
+      "statement": {
+        "pt": "Em linguagens sem SDK oficial, é possível usar o Claude Code rodando a CLI como subprocesso com `-p` e `--output-format json`.",
+        "en": "In languages without an official SDK, you can use Claude Code by running the CLI as a subprocess with `-p` and `--output-format json`."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O Agent SDK oficial é para Python e TypeScript; para outras linguagens, a documentação indica executar a CLI em modo -p com saída JSON.",
+        "en": "True. The official Agent SDK covers Python and TypeScript; for other languages, the docs suggest running the CLI in -p mode with JSON output."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-013",
+      "level": "advanced",
+      "category": "plugins",
+      "answer": true,
+      "statement": {
+        "pt": "Um plugin do Claude Code é um diretório que pode agrupar skills, agents, hooks e servidores MCP, instalados como uma unidade.",
+        "en": "A Claude Code plugin is a directory that can bundle skills, agents, hooks and MCP servers, installed as one unit."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. O manifesto fica em .claude-plugin/plugin.json. Esses componentes também funcionam sozinhos; o plugin serve para empacotar e distribuir.",
+        "en": "True. The manifest lives in .claude-plugin/plugin.json. Those components also work on their own; a plugin packages and distributes them."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/plugins/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-014",
+      "level": "advanced",
+      "category": "plugins",
+      "answer": false,
+      "statement": {
+        "pt": "O código de um plugin instalado roda em sandbox, sem acesso aos privilégios do seu usuário.",
+        "en": "Code from an installed plugin runs in a sandbox, without access to your user privileges."
+      },
+      "explanation": {
+        "pt": "Falso. A documentação alerta que um plugin instalado pode executar código com os privilégios do seu usuário; instale apenas de fontes confiáveis.",
+        "en": "False. The docs warn that an installed plugin can run code with your user privileges; only install from sources you trust."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/plugins/overview",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-015",
+      "level": "advanced",
+      "category": "plugins",
+      "answer": false,
+      "statement": {
+        "pt": "Para distribuir plugins à equipe, o repositório do marketplace precisa ser público.",
+        "en": "To distribute plugins to your team, the marketplace repository must be public."
+      },
+      "explanation": {
+        "pt": "Falso. O repositório do marketplace pode ser privado; os colegas o adicionam com claude plugin marketplace add <dono>/<repo>.",
+        "en": "False. The marketplace repository can be private; teammates add it with claude plugin marketplace add <owner>/<repo>."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-016",
+      "level": "advanced",
+      "category": "github-actions",
+      "answer": true,
+      "statement": {
+        "pt": "Com o GitHub Actions configurado, mencionar `@claude` em um comentário de PR ou issue faz o Claude analisar o código e implementar mudanças.",
+        "en": "With GitHub Actions set up, mentioning `@claude` in a PR or issue comment has Claude analyze the code and implement changes."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. A action anthropics/claude-code-action responde a menções @claude, podendo analisar, implementar alterações e fazer push de commits.",
+        "en": "True. The anthropics/claude-code-action action responds to @claude mentions and can analyze, implement changes and push commits."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/github-actions",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-017",
+      "level": "advanced",
+      "category": "github-actions",
+      "answer": false,
+      "statement": {
+        "pt": "O comando `/install-github-app` também configura repositórios hospedados no GitLab e no Bitbucket.",
+        "en": "The `/install-github-app` command also sets up repositories hosted on GitLab and Bitbucket."
+      },
+      "explanation": {
+        "pt": "Falso. O /install-github-app funciona apenas com repositórios do github.com; em gitlab.com ou bitbucket.org ele mostra um aviso e encerra.",
+        "en": "False. /install-github-app works only with github.com repositories; on gitlab.com or bitbucket.org it prints a notice and exits."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/github-actions",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-018",
+      "level": "advanced",
+      "category": "github-actions",
+      "answer": false,
+      "statement": {
+        "pt": "Qualquer pessoa, mesmo sem acesso de escrita ao repositório, pode acionar o Claude no GitHub Actions mencionando `@claude`.",
+        "en": "Anyone, even without write access to the repository, can trigger Claude in GitHub Actions by mentioning `@claude`."
+      },
+      "explanation": {
+        "pt": "Falso. O usuário que dispara a ação precisa ter acesso de escrita ao repositório; bots são rejeitados, a menos que estejam em allowed_bots.",
+        "en": "False. The triggering user must have write access to the repository; bots are rejected unless listed in allowed_bots."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/github-actions",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-019",
+      "level": "advanced",
+      "category": "context-management",
+      "answer": true,
+      "statement": {
+        "pt": "O `/compact` precisa ler a conversa que vai resumir, então compactar um contexto grande é, por si só, uma requisição grande.",
+        "en": "`/compact` has to read the conversation it summarizes, so compacting a large context is itself a large request."
+      },
+      "explanation": {
+        "pt": "Verdadeiro. Quando você quer recomeçar em vez de manter a continuidade, o /clear não tem custo, enquanto o /compact consome tokens para gerar o resumo.",
+        "en": "True. When you want a fresh start instead of continuity, /clear costs nothing, while /compact spends tokens to produce the summary."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/costs",
+      "volatile": false,
+      "reviewed": false
+    },
+    {
+      "id": "adv-020",
+      "level": "advanced",
+      "category": "context-management",
+      "answer": false,
+      "statement": {
+        "pt": "Além de limpar a conversa, o `/clear` descarta a memória do projeto (`CLAUDE.md`), começando totalmente do zero.",
+        "en": "Besides clearing the conversation, `/clear` discards project memory (`CLAUDE.md`), starting completely from scratch."
+      },
+      "explanation": {
+        "pt": "Falso. O /clear começa uma conversa nova para outra tarefa, mas mantém a memória do projeto, como o CLAUDE.md.",
+        "en": "False. /clear starts a fresh conversation for a new task but keeps project memory, such as CLAUDE.md."
+      },
+      "sourceUrl": "https://code.claude.com/docs/en/commands",
+      "volatile": false,
+      "reviewed": false
+    }
+  ]
+}
