@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-28",
   "questions": [
     {
       "id": "beg-001",
@@ -17,7 +17,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-002",
@@ -34,7 +34,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-003",
@@ -51,7 +51,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/platforms",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-004",
@@ -68,7 +68,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/checkpointing",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-005",
@@ -85,7 +85,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/checkpointing",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-006",
@@ -102,7 +102,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/setup",
       "volatile": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-007",
@@ -119,7 +119,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/authentication",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-008",
@@ -136,7 +136,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/costs",
       "volatile": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-009",
@@ -153,7 +153,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/third-party-integrations",
       "volatile": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-010",
@@ -170,7 +170,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/overview",
       "volatile": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-011",
@@ -187,7 +187,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/security",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-012",
@@ -204,7 +204,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/security",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-013",
@@ -221,7 +221,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/data-usage",
       "volatile": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-014",
@@ -238,7 +238,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-015",
@@ -255,7 +255,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/data-usage",
       "volatile": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-016",
@@ -272,7 +272,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-017",
@@ -289,7 +289,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/platforms",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-018",
@@ -306,7 +306,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/claude-code-on-the-web",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-019",
@@ -323,7 +323,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "beg-020",
@@ -340,7 +340,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/platforms",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-001",
@@ -357,7 +357,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/setup",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-002",
@@ -374,7 +374,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/setup",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-003",
@@ -391,7 +391,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/memory",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-004",
@@ -408,7 +408,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/memory",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-005",
@@ -425,7 +425,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/commands",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-006",
@@ -442,7 +442,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/commands",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-007",
@@ -459,7 +459,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/permissions",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-008",
@@ -476,7 +476,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-009",
@@ -493,7 +493,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/mcp",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-010",
@@ -510,7 +510,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/mcp",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-011",
@@ -527,7 +527,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/skills",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-012",
@@ -544,7 +544,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/skills",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-013",
@@ -561,7 +561,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-014",
@@ -578,7 +578,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-015",
@@ -595,7 +595,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-016",
@@ -612,7 +612,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-017",
@@ -629,7 +629,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/memory",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-018",
@@ -646,7 +646,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/memory",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-019",
@@ -663,7 +663,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/worktrees",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "int-020",
@@ -680,7 +680,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/worktrees",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-001",
@@ -697,7 +697,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/hooks",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-002",
@@ -714,7 +714,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/hooks",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-003",
@@ -731,7 +731,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/hooks",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-004",
@@ -748,7 +748,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/settings",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-005",
@@ -765,7 +765,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/settings",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-006",
@@ -782,7 +782,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/settings",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-007",
@@ -799,7 +799,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/headless",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-008",
@@ -816,7 +816,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/headless",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-009",
@@ -833,7 +833,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/headless",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-010",
@@ -850,7 +850,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-011",
@@ -867,7 +867,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-012",
@@ -884,7 +884,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-013",
@@ -901,7 +901,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/plugins/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-014",
@@ -918,7 +918,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/plugins/overview",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-015",
@@ -935,7 +935,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/plugins/create-marketplace",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-016",
@@ -952,7 +952,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/github-actions",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-017",
@@ -969,7 +969,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/github-actions",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-018",
@@ -981,12 +981,12 @@
         "en": "Anyone, even without write access to the repository, can trigger Claude in GitHub Actions by mentioning `@claude`."
       },
       "explanation": {
-        "pt": "Falso. O usuário que dispara a ação precisa ter acesso de escrita ao repositório; bots são rejeitados, a menos que estejam em allowed_bots.",
-        "en": "False. The triggering user must have write access to the repository; bots are rejected unless listed in allowed_bots."
+        "pt": "Falso. Por padrão, o usuário que dispara a ação precisa ter acesso de escrita ao repositório; só quem estiver em allowed_non_write_users é exceção. Bots são rejeitados, a menos que estejam em allowed_bots.",
+        "en": "False. By default, the triggering user must have write access to the repository; only users listed in allowed_non_write_users are exempt. Bots are rejected unless listed in allowed_bots."
       },
       "sourceUrl": "https://code.claude.com/docs/en/github-actions",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-019",
@@ -1003,7 +1003,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/costs",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "adv-020",
@@ -1020,7 +1020,7 @@
       },
       "sourceUrl": "https://code.claude.com/docs/en/commands",
       "volatile": false,
-      "reviewed": false
+      "reviewed": true
     }
   ]
 }
