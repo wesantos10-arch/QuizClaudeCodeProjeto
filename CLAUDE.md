@@ -50,6 +50,10 @@ Env (`.env.example` → `.env.local`): `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KE
 - `src/app/[locale]/layout.tsx` is the root layout (no `src/app/layout.tsx`); pages call `setRequestLocale(locale)`.
 - UI strings live in `messages/{pt,en}.json` — keep both files' keys in sync. Question text never goes in `messages/` (the whole message tree is sent to the client).
 
+## Versioning (every push to GitHub)
+
+Each push that reaches `main` is a version: bump `package.json` (`npm version X.Y.Z --no-git-tag-version`), add an entry to `CHANGELOG.md` (Portuguese), and after merge create an annotated tag `vX.Y.Z` on the `main` commit plus a GitHub Release (`gh release create vX.Y.Z --notes ...`). Scheme until public launch: `0.<PRD phase>.<patch>`. Minor = new PRD phase, patch = fixes/tests/content. `1.0.0` = public launch (phase 9).
+
 Planned CI order (GitHub Actions): lint → typecheck → validate:questions → test → build.
 
 `AGENTS.md` is written by `next dev` (Next.js agent rules); it is expected to reappear if deleted. Leave it alone.
