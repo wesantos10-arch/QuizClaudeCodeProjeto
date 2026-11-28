@@ -31,13 +31,28 @@ npm run build
 
 Vitest (`vitest.config.mts`) aliases `server-only` to a stub (`tests/unit/server-only-stub.ts`), so server-only modules can be unit-tested.
 
+Not set up yet (later PRD phases): `playwright.config.*` / `tests/e2e/`, and `.github/workflows/`. Create them when the phase calls for it rather than assuming they exist.
+
+Env (`.env.example` → `.env.local`): `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `IP_HASH_SALT`, `ALLOW_UNREVIEWED`, `CRON_SECRET`, `NEXT_PUBLIC_SITE_URL`. DB changes go in a new file under `supabase/migrations/` (applied with `npx supabase db push`); never edit an applied migration.
+
+## Code map (request flow)
+
+- `src/app/api/quiz/{start,next,answer}/route.ts` — the whole match lifecycle. `start` validates input (`schemas.ts`), normalizes/filters the nickname (`text.ts`, `profanity.ts`), rate-limits by `hashIp` (`request.ts`), calls `drawQuestions` (`draw.ts`) and inserts the session. `next` serves the current question and stamps `current_served_at`. `answer` scores via `scoring.ts` and writes `session_answers`.
+- `src/lib/sessions.ts` — `loadSession` / `enforceExpiry` / `loadAnswers`; every route must call `enforceExpiry` before acting on a session.
+- `src/lib/questions.ts` (server-only) loads the bank; `toPublicQuestion` is the only shape that may leave the server. `src/lib/levels.ts` and `src/lib/api-types.ts` are the client-safe shared types — put anything the client needs there, not in `questions.ts`/`schemas.ts`.
+- `src/lib/validate-bank.ts` holds the bank rules; `scripts/validate-questions.ts` is a thin CLI over it.
+- `src/app/api/cron/expire/route.ts` — Vercel Cron (`vercel.json`) calls the `expire_stale_sessions()` SQL function, authorized by `Authorization: Bearer $CRON_SECRET`.
+- Client: `src/components/quiz/QuizGame.tsx` drives the match. `src/lib/client-storage.ts` keeps the player and recent match IDs in `localStorage`, the active session in `sessionStorage` (per tab); all access is try/catch-wrapped.
+
 ## i18n layout
 
 - Locales `pt` (default) and `en` in `src/i18n/routing.ts`; use `Link`/`useRouter` from `@/i18n/navigation`, not `next/link`.
 - `src/app/[locale]/layout.tsx` is the root layout (no `src/app/layout.tsx`); pages call `setRequestLocale(locale)`.
 - UI strings live in `messages/{pt,en}.json` — keep both files' keys in sync. Question text never goes in `messages/` (the whole message tree is sent to the client).
 
-CI order (GitHub Actions): lint → typecheck → validate:questions → test → build.
+Planned CI order (GitHub Actions): lint → typecheck → validate:questions → test → build.
+
+`AGENTS.md` is written by `next dev` (Next.js agent rules); it is expected to reappear if deleted. Leave it alone.
 
 ## Architecture invariants (anti-cheat — do not break)
 
