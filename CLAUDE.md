@@ -42,6 +42,7 @@ Env (`.env.example` → `.env.local`): `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KE
 - `src/lib/questions.ts` (server-only) loads the bank; `toPublicQuestion` is the only shape that may leave the server. `src/lib/levels.ts` and `src/lib/api-types.ts` are the client-safe shared types — put anything the client needs there, not in `questions.ts`/`schemas.ts`.
 - `src/lib/validate-bank.ts` holds the bank rules; `scripts/validate-questions.ts` is a thin CLI over it.
 - `src/app/api/cron/expire/route.ts` — Vercel Cron (`vercel.json`) calls the `expire_stale_sessions()` SQL function, authorized by `Authorization: Bearer $CRON_SECRET`.
+- Leaderboard: pure ranking/tie-break rules in `src/lib/leaderboard.ts` (client-safe); `src/lib/leaderboard-query.ts` (server-only) reads completed sessions already in tie-break order and dedupes in JS (no SQL function needed). Used by both `/api/leaderboard` and the `[locale]/leaderboard` page, which queries directly instead of calling its own API.
 - Client: `src/components/quiz/QuizGame.tsx` drives the match. `src/lib/client-storage.ts` keeps the player and recent match IDs in `localStorage`, the active session in `sessionStorage` (per tab); all access is try/catch-wrapped.
 
 ## i18n layout

@@ -107,5 +107,28 @@
     "specialist": "Specialist",
     "expert": "Claude Code Expert",
     "master": "Claude Code Master"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "caption": "Player leaderboard, highest score first",
+    "periodLabel": "Period",
+    "periods": {
+      "day": "Today",
+      "week": "Week",
+      "month": "Month",
+      "all": "All time"
+    },
+    "teamLabel": "Team",
+    "allTeams": "All teams",
+    "apply": "Filter",
+    "rank": "#",
+    "nickname": "Nickname",
+    "team": "Team",
+    "score": "Points",
+    "correct": "Correct",
+    "date": "Date",
+    "you": "you",
+    "empty": "No finished matches in this period yet. Want to be the first?",
+    "play": "Play"
   }
 }
