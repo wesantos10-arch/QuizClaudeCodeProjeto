@@ -107,5 +107,28 @@
     "specialist": "Especialista",
     "expert": "Expert em Claude Code",
     "master": "Mestre do Claude Code"
+  },
+  "leaderboard": {
+    "title": "Ranking",
+    "caption": "Ranking de jogadores, da maior para a menor pontuação",
+    "periodLabel": "Período",
+    "periods": {
+      "day": "Hoje",
+      "week": "Semana",
+      "month": "Mês",
+      "all": "Sempre"
+    },
+    "teamLabel": "Equipe",
+    "allTeams": "Todas as equipes",
+    "apply": "Filtrar",
+    "rank": "#",
+    "nickname": "Apelido",
+    "team": "Equipe",
+    "score": "Pontos",
+    "correct": "Acertos",
+    "date": "Data",
+    "you": "você",
+    "empty": "Nenhuma partida concluída neste período ainda. Que tal ser o primeiro?",
+    "play": "Jogar"
   }
 }

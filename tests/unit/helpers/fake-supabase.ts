@@ -32,7 +32,8 @@ class Query implements PromiseLike<Result> {
   private head = false;
   private returning = false;
   private mode: "many" | "single" | "maybe" = "many";
-  private orderBy: string | undefined;
+  private orderBy: { col: string; asc: boolean }[] = [];
+  private max = Infinity;
 
   constructor(
     private readonly db: FakeDb,
@@ -70,8 +71,16 @@ class Query implements PromiseLike<Result> {
     this.filters.push((r) => (r[col] as string | number) >= value);
     return this;
   }
-  order(col: string) {
-    this.orderBy = col;
+  not(col: string, op: "is", value: null) {
+    this.filters.push((r) => r[col] !== value);
+    return this;
+  }
+  order(col: string, opts?: { ascending?: boolean }) {
+    this.orderBy.push({ col, asc: opts?.ascending ?? true });
+    return this;
+  }
+  limit(n: number) {
+    this.max = n;
     return this;
   }
   single() {
@@ -124,14 +133,18 @@ class Query implements PromiseLike<Result> {
       return this.returning ? this.shape(matched) : { data: null, error: null };
     }
 
-    if (this.orderBy) {
-      const col = this.orderBy;
-      matched.sort((a, b) => ((a[col] as number) < (b[col] as number) ? -1 : 1));
-    }
+    matched.sort((a, b) => {
+      for (const { col, asc } of this.orderBy) {
+        const x = a[col] as number | string;
+        const y = b[col] as number | string;
+        if (x !== y) return (x < y ? -1 : 1) * (asc ? 1 : -1);
+      }
+      return 0;
+    });
     if (this.countExact) {
       return { data: this.head ? null : matched, error: null, count: matched.length };
     }
-    return this.shape(matched);
+    return this.shape(matched.slice(0, this.max));
   }
 }
 
